@@ -303,6 +303,58 @@ body.short .dev .ic{font-size:28px}
 .bracket-trophy{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);font-size:46px;text-align:center;filter:drop-shadow(0 0 12px #ffc94d);pointer-events:none;z-index:0}
 .bracket-trophy b,.bracket-trophy small{display:block;font-size:10px;color:#ffe58d;letter-spacing:1px}
 @media(max-width:700px){.bracket-board{overflow-x:auto}.bracket-grid{width:840px;grid-template-columns:repeat(7,112px);min-height:480px}.bracket-title{position:sticky;left:0}}
+/* career */
+.cr{gap:12px;color:#fff}.cr h1{margin:0}.cr .mut,.mut{color:rgba(255,255,255,.62);font-size:13px;margin:4px 0}
+.cr-k{display:block;font-size:11px;font-weight:900;letter-spacing:1.4px;color:#7dd3a8;margin:2px 0 6px}
+.cr-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.cr-tt{flex:1;min-width:140px}.cr-tt h1{font-size:22px}.cr-tt small{opacity:.65;font-size:12px}
+.cr-wal{display:flex;gap:6px}.cr-wal span{padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.1);font-weight:800;font-size:13px}
+.cr-toast{padding:10px 14px;border-radius:12px;background:linear-gradient(90deg,rgba(74,222,128,.25),rgba(74,222,128,.08));border:1px solid rgba(74,222,128,.5);font-weight:800;font-size:14px}
+.cr-card{padding:16px;border-radius:18px;background:rgba(8,20,13,.72);border:1.5px solid rgba(255,255,255,.14);display:flex;flex-direction:column;gap:8px;min-width:0}
+.cr-hub{display:grid;grid-template-columns:260px minmax(0,1fr) 300px;gap:14px;align-items:start}.cr-l,.cr-c,.cr-r{display:flex;flex-direction:column;gap:12px;min-width:0}
+.cr-grid2{display:grid;grid-template-columns:260px 1fr;gap:14px}
+@media(max-width:860px){.cr-hub,.cr-grid2{grid-template-columns:1fr}}
+.crest{--z:28px;display:inline-grid;place-items:center;width:var(--z);height:var(--z);border-radius:50% 50% 46% 46%;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;font-weight:900;font-size:calc(var(--z)*.36);letter-spacing:-.5px;text-shadow:0 1px 2px #0008;border:2px solid #fff6;flex:none;vertical-align:middle}
+.pcard{border-radius:20px;padding:14px;background:linear-gradient(160deg,var(--a) 0%,#0b1510 62%);border:2px solid var(--b);box-shadow:0 14px 40px #0008,inset 0 0 40px #fff1;display:flex;flex-direction:column;gap:8px}
+.pc-h{display:flex;justify-content:space-between;align-items:flex-end}.pc-o{display:flex;flex-direction:column;gap:4px;align-items:flex-start}.pc-o b{font-size:54px;line-height:.9;font-weight:900;color:#ffe27a;text-shadow:0 2px 10px #0008}.pc-o small{font-weight:900;letter-spacing:2px;opacity:.85}
+.pc-n{font-size:20px;font-weight:900;text-align:center;text-transform:uppercase;letter-spacing:1px}.pc-s{font-size:12px;text-align:center;opacity:.8;margin-top:-6px}
+.pc-a{display:grid;gap:5px;border-top:1px solid #fff3;padding-top:8px}.pa{display:grid;grid-template-columns:1fr 28px 70px;gap:6px;align-items:center;font-size:12px;font-weight:700}.pa b{text-align:right;font-size:15px}
+.pc-m{display:grid;gap:5px;font-size:11px;font-weight:800;opacity:.95}.pc-m>div{display:grid;grid-template-columns:54px 1fr;gap:8px;align-items:center}
+.cbar{display:block;height:7px;border-radius:9px;background:#0006;overflow:hidden}.cbar i{display:block;height:100%;border-radius:9px;background:#60a5fa}.cbar.gH i{background:linear-gradient(90deg,#34d399,#a3e635)}.cbar.gM i{background:linear-gradient(90deg,#fbbf24,#fde047)}.cbar.gL i{background:#f87171}
+b.gH,em.gH{color:#a3e635}b.gM,em.gM{color:#fde047}b.gL,em.gL{color:#fca5a5}
+.fixc{padding:18px;border-radius:22px;background:radial-gradient(circle at 50% 0,rgba(74,222,128,.22),rgba(8,20,13,.8) 70%);border:1.5px solid rgba(74,222,128,.4);display:flex;flex-direction:column;gap:12px;align-items:center;text-align:center}
+.fx{display:flex;align-items:center;justify-content:center;gap:clamp(14px,5vw,44px);width:100%}.fxt{display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}.fxt b{font-size:16px}.fxt small{opacity:.65}.vs{font-size:26px;font-weight:900;color:#ffd60a;text-shadow:0 0 14px #ffd60a88}
+.cr-play{width:min(320px,100%)}
+.tls{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}.tl{display:flex;flex-direction:column;align-items:center;gap:2px;padding:7px 2px;border-radius:12px;background:rgba(255,255,255,.07);border:1.5px solid transparent;font-size:11px}.tl b{font-size:15px}.tl small{opacity:.8;font-size:10px;min-height:12px}
+.tl.W{background:rgba(74,222,128,.28)}.tl.L{background:rgba(248,113,113,.3)}.tl.D{background:rgba(251,191,36,.28)}.tl.cur{border-color:#ffd60a;box-shadow:0 0 14px #ffd60a55}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}@media(max-width:560px){.tiles{grid-template-columns:repeat(2,1fr)}}
+.tile{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 6px;border-radius:16px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.14);color:#fff;cursor:pointer;font:inherit;transition:transform .12s,background .12s}.tile:hover{transform:translateY(-2px);background:rgba(74,222,128,.18)}
+.tile .ti{font-size:26px}.tile b{font-size:14px}.tile small{font-size:11px;opacity:.7}.tile.done{opacity:.55}
+.news{padding:12px 14px;border-radius:14px;background:rgba(255,255,255,.06)}.news p{margin:3px 0;font-size:13px;opacity:.9}
+.ctb{width:100%;border-collapse:collapse;font-size:12px}.ctb th{font-size:10px;opacity:.6;text-align:left;padding:2px 3px}.ctb td{padding:4px 3px}.ctb td:first-child{opacity:.6;width:16px}.ctb tr.me{background:rgba(255,214,10,.16);font-weight:900}.ctb td:nth-child(n+3),.ctb th:nth-child(n+3){text-align:right}.ctb .crest{margin-right:3px}
+.sc>div{display:grid;grid-template-columns:16px 20px 1fr auto;gap:6px;align-items:center;padding:4px 0;font-size:13px}.sc .me{color:#ffd60a;font-weight:900}.sc em{font-style:normal;font-weight:900}
+.stat{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:4px}.stat b{display:block;font-size:17px}.stat small{font-size:10px;opacity:.6}
+.cin{padding:12px;border-radius:12px;border:1.5px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);color:#fff;font-size:17px;font-weight:800;text-align:center;width:100%;box-sizing:border-box}
+.cavs{align-self:center;background:radial-gradient(#4ade8033,transparent 70%)}
+.opt4{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.op{display:flex;flex-direction:column;align-items:center;gap:3px;padding:12px 8px;border-radius:14px;border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;font:inherit;cursor:pointer;text-align:center}.op span{font-size:24px}.op b{font-size:14px}.op small{font-size:11px;opacity:.7}.op.on{border-color:#4ade80;background:rgba(74,222,128,.2);box-shadow:0 0 16px #4ade8044}.op.s{padding:8px}.op.wide{width:100%;margin-top:8px;flex-direction:column}.op:disabled{opacity:.45}
+.clubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.club{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 8px;border-radius:14px;border:1.5px solid rgba(255,255,255,.16);background:rgba(255,255,255,.06);color:#fff;font:inherit;cursor:pointer;text-align:center}.club b{font-size:14px}.club small{font-size:11px;opacity:.7}.club em{font-style:normal;font-size:11px;color:#ffd60a;font-weight:800}.club.on{border-color:#4ade80;background:rgba(74,222,128,.2)}.club.cur{border-color:#ffd60a;background:rgba(255,214,10,.12)}.club:disabled{opacity:.45;cursor:default}
+.cont{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:14px 16px;border-radius:18px;background:linear-gradient(90deg,rgba(255,214,10,.2),rgba(8,20,13,.7));border:1.5px solid rgba(255,214,10,.5)}.cont-l{display:flex;gap:12px;align-items:center}.cont-l small{display:block;opacity:.75;font-size:12px}
+.cr-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;bottom:0;padding:10px 0}.cr-foot span{font-size:18px;font-weight:900;color:#ffe27a}
+.trow{display:flex;align-items:center;gap:8px;padding:6px 0}.trow .ti{font-size:22px}.tg{flex:1}.tg b{display:flex;justify-content:space-between;font-size:14px;margin-bottom:3px}.tg em{font-style:normal}.mini.gold{background:#ffd60a;color:#241a00}.mini:disabled{opacity:.4}
+.big-n{display:flex;align-items:baseline;gap:8px}.big-n b{font-size:56px;color:#ffd60a;line-height:1}.aw{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:rgba(255,214,10,.12);margin:3px 0}.aw span{font-size:22px}.aw b{flex:1}.aw em{font-style:normal;font-weight:900;color:#ffd60a}
+.legacy{align-items:center;text-align:center}
+.cr .cr-card{align-items:stretch;text-align:left;background-clip:padding-box}.cr .cin{text-transform:none;letter-spacing:0;font-style:normal;height:auto;margin:0}
+.cr .ctb{display:table;table-layout:auto}.cr .ctb tr{display:table-row;background:none}.cr .ctb tr.me{background:rgba(255,214,10,.16)}.cr .ctb td,.cr .ctb th{display:table-cell;border:0;padding:4px 3px;text-align:left;background:none;white-space:nowrap}.cr .ctb td:nth-child(n+3),.cr .ctb th:nth-child(n+3){text-align:right}.cr .ctb td:nth-child(2){width:100%;white-space:normal}
+.cr .cbar{min-width:40px}.cr .pa b{background:none;padding:0;border:0;box-shadow:none}
+.cr-foot{position:static}.cr-card.legacy,.cr-card.stat{align-items:center}.cr .tg b,.cr .aw b,.cr .op b{background:none}
+.tiles>*{min-width:0}.cr-c>*{min-width:0}.tile b{font-size:13px}
+
+.pc-x{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center;font-size:11px;font-weight:800}.cbar.gX i{background:linear-gradient(90deg,#60a5fa,#c084fc)}
+.spb{border:0;border-radius:10px;padding:7px 10px;background:#ffd60a;color:#241a00;font-weight:900;cursor:pointer;animation:spb 1.4s infinite}@keyframes spb{50%{transform:scale(1.04)}}
+.perk{font-style:normal;font-size:11px;color:#ffd60a;font-weight:800;margin-top:4px}.fv{color:#ffd60a;font-weight:800}
+.lvl{display:flex;justify-content:space-between;align-items:center}.lvl b{font-size:22px;display:block}.lvl small{opacity:.65}.spn{text-align:center;background:#ffd60a22;border:1.5px solid #ffd60a;border-radius:14px;padding:6px 14px}.spn b{color:#ffd60a;font-size:28px}
+.xps{width:100%;text-align:left;display:grid;gap:3px}.xps div{display:flex;justify-content:space-between;font-size:13px}.xps b{color:#a5b4fc}
+.lvup{padding:10px;border-radius:12px;background:linear-gradient(90deg,#7c3aed55,#2563eb55);font-weight:900;text-align:center;border:1.5px solid #a5b4fc}
+.tiles{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))!important}
 </style><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script></head><body>
 <div id="w"><canvas id="c" width="568" height="400" aria-label="ISO Soccer game"></canvas>
 <div id="safe"></div>
@@ -988,36 +1040,215 @@ const cpuSide=t=>online()||t===1;
 const TOURNEY_ROUNDS=['Round of 16','Quarterfinal','Semifinal','Final'];
 const TOURNEY_OPPONENTS=['Harbor FC','Metro United','Royal City','Westfield FC'];
 let tournament={active:false,round:0,baseLvl:3,results:[],bracket:null};
-let career = { active: false, name: 'Player', pos: 'F', age: 20, country: 0, team: 0, rating: 70, wages: 1000, contract: 12, season: 1, week: 1, maxWeeks: 38, goals: 0 };
-const CAREER_TEAMS = ['Metro United', 'Harbor FC', 'Royal City', 'Westfield FC', 'Capital FC', 'Summit FC', 'Lakeside FC', 'Riverside FC'];
-function startCareer() {
-  career.active = true;
-  career.name = $('c_name').value || 'Player';
-  career.pos = $('c_pos').value;
-  career.team = parseInt($('c_team').value);
-  career.week = 1; career.season = 1; career.goals = 0; career.rating = 70; career.wages = 500;
-  menu('careerHub');
-}
-function playCareerMatch() {
-  modeI = 5;
-  lvl = 3;
-  tournament.active = false;
-  view = '';
-  pausedFrom = null;
-  for (const k in keys) keys[k] = 0;
-  ts = false;
-  localSh = false;
-  resetTouch();
-  newMatch();
-  fit();
-  state = 'play';
-  $('ov').style.display = 'none';
-  sfx('whistle');
-  ambStart();
-}
+// ---- player career: create a player, play a season of league matches, train, transfer, do interviews and chase awards. Saved on this device ----
+const CT=[
+ {n:'Metro United',s:'MU',a:'#2563eb',b:'#93c5fd',ovr:78,st:'K. Marlow'},{n:'Harbor FC',s:'HF',a:'#0e7490',b:'#67e8f9',ovr:74,st:'T. Okafor'},
+ {n:'Royal City',s:'RC',a:'#b91c1c',b:'#fca5a5',ovr:80,st:'J. Duarte'},{n:'Westfield FC',s:'WF',a:'#15803d',b:'#86efac',ovr:72,st:'L. Petrov'},
+ {n:'Capital FC',s:'CF',a:'#7c3aed',b:'#c4b5fd',ovr:76,st:'A. Mendes'},{n:'Summit FC',s:'SF',a:'#ea580c',b:'#fdba74',ovr:70,st:'R. Haas'},
+ {n:'Lakeside FC',s:'LF',a:'#0891b2',b:'#a5f3fc',ovr:68,st:'S. Ito'},{n:'Riverside FC',s:'RF',a:'#ca8a04',b:'#fde047',ovr:66,st:'D. Costa'}];
+const CAREER_TEAMS=CT.map(t=>t.n);
+const CATT=[['pace','Pace','⚡'],['shoot','Shooting','🎯'],['pass','Passing','🎩'],['dri','Dribbling','🌀'],['def','Defending','🛡️'],['stam','Stamina','🫁']];
+const CPOS={
+ F:{n:'Striker',ic:'🎯',d:'Lives in the box. Finishing wins games.',a:[60,64,50,56,30,56],w:[.15,.38,.12,.17,.03,.15]},
+ W:{n:'Winger',ic:'💨',d:'Pace and tricks down the flank.',a:[68,56,54,62,32,58],w:[.27,.20,.15,.23,.03,.12]},
+ M:{n:'Midfielder',ic:'🎩',d:'Runs the game. Passing and engine.',a:[54,52,64,58,50,60],w:[.10,.10,.30,.20,.15,.15]},
+ D:{n:'Defender',ic:'🛡️',d:'Wins the ball back and starts attacks.',a:[54,34,52,46,64,60],w:[.10,.03,.15,.10,.45,.17]}};
+// playstyles: each has stat tweaks, the stats it is good at growing, and a perk that really changes how you play
+const CSTY={
+ F:[{id:'poach',n:'Poacher',d:'Lethal in the box',m:[2,8,-2,0,0,-2],fav:['shoot','pace'],perk:'Box finisher: much bigger green zone inside the box'},
+    {id:'target',n:'Target Man',d:'Strong, hard to move',m:[-4,4,0,0,2,8],fav:['stam','shoot'],perk:'Hold-up play: defenders find it much harder to win the ball off you'},
+    {id:'complete',n:'Complete Forward',d:'Does a bit of everything',m:[2,3,4,3,0,0],fav:['pass','dri'],perk:'Clever link-up: sharper passes and harder shots'},
+    {id:'press',n:'Pressing Forward',d:'Never stops running',m:[3,0,0,0,6,6],fav:['def','stam'],perk:'Relentless: you win the ball back faster'}],
+ W:[{id:'inside',n:'Inside Forward',d:'Cuts in and shoots',m:[2,8,-2,4,-2,-2],fav:['shoot','dri'],perk:'Cut-inside finesse: bigger green zone from range'},
+    {id:'trad',n:'Traditional Winger',d:'Byline and crosses',m:[4,-2,8,2,0,0],fav:['pass','pace'],perk:'Crossing: passes and crosses are far more accurate'},
+    {id:'speed',n:'Speed Merchant',d:'Too quick to catch',m:[10,0,-2,2,-2,0],fav:['pace','dri'],perk:'Afterburners: dashes are faster'},
+    {id:'tricky',n:'Tricky Dribbler',d:'Ball glued to his feet',m:[0,0,2,10,-2,0],fav:['dri','pace'],perk:'Close control: hard to tackle and the ball never gets loose'}],
+ M:[{id:'regista',n:'Deep Playmaker',d:'Passes pick teams apart',m:[-2,0,10,2,0,0],fav:['pass','dri'],perk:'Vision: passes go exactly where you point'},
+    {id:'b2b',n:'Box-to-Box',d:'Tireless engine',m:[3,0,0,0,2,8],fav:['stam','pace'],perk:'Engine: you lose far less energy in matches'},
+    {id:'destroyer',n:'Ball Winner',d:'Breaks up play',m:[0,-2,0,0,10,4],fav:['def','stam'],perk:'Tackling: you win the ball back much faster'},
+    {id:'shadow',n:'Shadow Striker',d:'Late runs into the box',m:[2,6,0,4,-2,0],fav:['shoot','dri'],perk:'Late arrival: bigger green zone near goal, harder shots'}],
+ D:[{id:'bpcb',n:'Ball-Playing CB',d:'Starts attacks from the back',m:[0,-2,8,6,0,0],fav:['pass','dri'],perk:'Distribution: passes are much more accurate'},
+    {id:'destr',n:'Destroyer',d:'Wins every duel',m:[0,-4,-2,0,10,4],fav:['def','stam'],perk:'Tackling: you win the ball back much faster'},
+    {id:'nonon',n:'No-Nonsense CB',d:'Safety first, hoof it clear',m:[0,-4,-6,-2,8,8],fav:['def','stam'],perk:'Clearances: passes from your own half fly further'},
+    {id:'sweeper',n:'Sweeper',d:'Reads the game, covers ground',m:[8,-2,2,0,6,-2],fav:['pace','def'],perk:'Recovery pace: you sprint faster when the other team has the ball'}]};
+const cSty=(pos,id)=>(CSTY[pos]||CSTY.F).find(x=>x.id===id)||CSTY[pos][0];
+const careerOvr=(a,pos)=>{const w=CPOS[pos].w;return Math.round(CATT.reduce((s,k,i)=>s+a[k[0]]*w[i],0))};
+const cblank=()=>({active:false,has:false,name:'Player',pos:'F',arch:'poach',team:0,age:19,season:1,week:1,maxWeeks:7,
+ a:{pace:60,shoot:60,pass:50,dri:50,def:30,stam:55},rating:55,energy:100,morale:60,fans:10,cash:2000,wages:600,contract:3,form:0,lvl:1,xp:0,sp:0,
+ goals:0,apps:0,w:0,d:0,l:0,tot:{g:0,apps:0,w:0,d:0,l:0},trophies:[],hist:[],res:[],tab:[],sched:[],tov:[],stk:[],opp:0,g0:0,did:{tr:0,me:0},news:[],last:null,ended:false,m:{p:0,tk:0,ot:0}});
+let career=cblank();
+const CK='isoCareer';
+function careerSave(){try{const o=Object.assign({},career,{active:false,has:true});localStorage.setItem(CK,JSON.stringify(o))}catch(_){}}
+function careerLoad(){try{const o=JSON.parse(localStorage.getItem(CK)||'null');if(o&&o.a&&o.sched&&o.sched.length){const b=cblank();o.a=Object.assign({},b.a,o.a);if(o.a.dri===undefined||!o.lvl){o.a.dri=Math.round((o.a.pace+o.a.pass)/2)-8}if(!CSTY[o.pos].some(x=>x.id===o.arch))o.arch=CSTY[o.pos][0].id;o.m=o.m||b.m;o.lvl=o.lvl||1;o.xp=o.xp||0;o.sp=o.sp||0;o.rating=careerOvr(o.a,o.pos);return o}}catch(_){}return null}
+function careerWipe(){try{localStorage.removeItem(CK)}catch(_){}}
+const cs={name:'Player',pos:'F',arch:'poach',team:0};
+let crNote='';
+const cclamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const crest=(i,sz)=>{const t=CT[i];return`<span class="crest" style="--a:${t.a};--b:${t.b};${sz?'--z:'+sz+'px':''}">${t.s}</span>`};
+function cMkSched(){const t=[0,1,2,3,4,5,6,7].sort(()=>Math.random()-.5),r=[];for(let w=0;w<7;w++){const p=[];for(let i=0;i<4;i++)p.push([t[i],t[7-i]]);r.push(p);t.splice(1,0,t.pop())}return r}
+function cNewSeason(){career.sched=cMkSched();career.tab=CT.map(()=>({p:0,w:0,d:0,l:0,gf:0,ga:0,pts:0}));career.stk=CT.map(()=>0);career.week=1;career.goals=0;career.res=[];career.ended=false;career.did={tr:0,me:0};career.apps=0;career.w=career.d=career.l=0;career.last=null}
+const cPerk=k=>career.active&&cSty(career.pos,career.arch).id===k;
+const cMe=p=>career.active&&p===TM[0][0];
+function startCareer(){const P=CPOS[cs.pos],m=cSty(cs.pos,cs.arch).m,a={};CATT.forEach((x,i)=>a[x[0]]=cclamp(P.a[i]+m[i],25,99));
+ career=Object.assign(cblank(),{name:(cs.name||'Player').trim().slice(0,14)||'Player',pos:cs.pos,arch:cs.arch,team:cs.team,a,has:true});
+ career.rating=careerOvr(a,cs.pos);career.tov=CT.map(t=>t.ovr);career.wages=300+Math.round(CT[cs.team].ovr*2);career.fans=4+Math.round(CT[cs.team].ovr/10);
+ cNewSeason();career.news=['Welcome to '+CT[cs.team].n+'. You are a rookie: train, earn XP and spend skill points.'];career.active=true;careerSave();menu('careerHub')}
+function careerContinue(){const o=careerLoad();if(!o)return;career=Object.assign(cblank(),o);career.active=true;menu('careerHub')}
+const cOpp=()=>{const p=career.sched[career.week-1].find(x=>x.includes(career.team));return p[0]===career.team?p[1]:p[0]};
+function cStand(){return CT.map((t,i)=>Object.assign({i},career.tab[i])).sort((a,b)=>b.pts-a.pts||(b.gf-b.ga)-(a.gf-a.ga)||b.gf-a.gf)}
+const cPoi=l=>{let L=Math.exp(-l),k=0,p=1;do{k++;p*=Math.random()}while(p>L);return k-1};
+function cSim(a,b){const sa=career.tov[a],sb=career.tov[b],ga=cPoi(1.3*Math.pow(sa/sb,4)),gb=cPoi(1.3*Math.pow(sb/sa,4));cTab(a,ga,b,gb);
+ for(const[t,g]of[[a,ga],[b,gb]])for(let i=0;i<g;i++)if(Math.random()<.45)career.stk[t]++}
+function cTab(a,ga,b,gb){const A=career.tab[a],B=career.tab[b];A.p++;B.p++;A.gf+=ga;A.ga+=gb;B.gf+=gb;B.ga+=ga;if(ga>gb){A.w++;B.l++;A.pts+=3}else if(ga<gb){B.w++;A.l++;B.pts+=3}else{A.d++;B.d++;A.pts++;B.pts++}}
+// ---- how your stats change the way you play ----
+const cF=k=>cclamp((career.a[k]-30)/60,0,1.25); // 0 = awful, 1 = good (90)
+function cPace(p){if(!cMe(p))return 1;const e=career.energy;let v=(.80+(career.a.pace-30)*.0042)*(e<50?1-(50-e)*.0016:1);
+ if(p.dash>0&&cPerk('speed'))v*=1.12;if(cPerk('sweeper')&&holder&&holder.t===1)v*=1.07;return v}
+function cGreen(p){if(!cMe(p))return 1;const d=Math.hypot(goalX(p.t)-p.x,CY-p.y);let v=(.42+.78*cF('shoot'))*(career.morale>70?1.12:career.morale<30?.85:1);
+ if(cPerk('poach')&&d<(full?130:170))v*=1.3;if(cPerk('inside')&&d>=(full?130:170)&&d<260)v*=1.25;if(cPerk('shadow')&&d<260)v*=1.15;return v}
+const cPow=p=>cMe(p)?(.78+.3*cF('shoot'))*(cPerk('complete')||cPerk('shadow')?1.08:1):1;
+function cPassErr(p,L){if(!cMe(p))return;let e=Math.max(0,75-career.a.pass)*.0075;if(cPerk('complete'))e*=.6;if(cPerk('trad'))e*=.45;if(cPerk('regista'))e*=.3;if(cPerk('bpcb'))e*=.4;
+ const g=(Math.random()+Math.random()-1)*e,c=Math.cos(g),s=Math.sin(g),x=L.vx,y=L.vy;L.vx=x*c-y*s;L.vy=x*s+y*c;
+ if(cPerk('nonon')&&Math.abs(B.x-(full?GL:GL))<(W*.5)&&B.x<W/2){L.vx*=1.2;L.vy*=1.2}}
+function cNeed(need,h,o){let n=need;
+ if(h===TM[0][0]){n*=.5+.85*cF('dri');if(cPerk('target'))n*=1.45;if(cPerk('tricky'))n*=1.3}
+ if(o===TM[0][0]){n*=1.9-1.0*cF('def');if(cPerk('destr')||cPerk('destroyer'))n*=.65;if(cPerk('press'))n*=.75}
+ return Math.max(4,Math.round(n))}
+function cTouch(h){if(!cMe(h)||cPerk('tricky'))return;const sp=Math.min(1,Math.hypot(h.vx,h.vy)/2.5),j=(1-cF('dri'))*3.6*sp;if(j>.2){B.x+=(Math.random()-.5)*j;B.y+=(Math.random()-.5)*j}}
+// ---- xp and skill points ----
+const cNeedXp=l=>80+l*30;
+function cAddXp(list){let t=0;list.forEach(x=>t+=x.x);career.xp+=t;const up=[];while(career.xp>=cNeedXp(career.lvl)){career.xp-=cNeedXp(career.lvl);career.lvl++;const sp=3+(career.lvl%5===0?2:0);career.sp+=sp;up.push({l:career.lvl,sp})}return up}
+const cCost=k=>{const v=career.a[k];let c=v>=85?3:v>=70?2:1;if(cSty(career.pos,career.arch).fav.includes(k))c=Math.max(1,c-(v>=70?1:0));return c};
+function cSpend(k){const c=cCost(k);if(career.sp<c||career.a[k]>=99)return;career.sp-=c;career.a[k]++;career.rating=careerOvr(career.a,career.pos);careerSave();menu('careerSkills')}
+function playCareerMatch(){const o=cOpp();career.opp=o;career.g0=career.goals;career.m={p:0,tk:0,ot:0};
+ modeI=5;lvl=cclamp(Math.round((career.tov[o]-62)/3.5),0,6);tournament.active=false;formSel[5]=Math.min(career.form||0,FORMS[5].length-1);
+ view='';pausedFrom=null;for(const k in keys)keys[k]=0;ts=false;localSh=false;resetTouch();newMatch();fit();state='play';$('ov').style.display='none';sfx('whistle');ambStart()}
+function careerFinish(w,s){const me=career.team,o=career.opp,gf=s[0],ga=s[1],r=gf>ga?'W':gf<ga?'L':'D',goals=career.goals-career.g0,old={m:career.morale,e:career.energy,f:career.fans,c:career.cash},M=career.m;
+ cTab(me,gf,o,ga);career.sched[career.week-1].forEach(p=>{if(!p.includes(me))cSim(p[0],p[1])});
+ career.apps++;career.tot.apps++;career.tot.g+=goals;if(r==='W'){career.w++;career.tot.w++}else if(r==='D'){career.d++;career.tot.d++}else{career.l++;career.tot.l++}
+ const rt=cclamp(5.6+goals*1.1+(r==='W'?.9:r==='L'?-.6:.1)+Math.min(1,M.p/20)*.5+Math.min(.8,M.tk*.2)+(Math.random()-.5)*.6,3,10);
+ const xl=[{n:r==='W'?'Win':r==='D'?'Draw':'Played',x:r==='W'?60:r==='D'?25:12}];
+ if(goals)xl.push({n:goals+' goal'+(goals>1?'s':''),x:goals*30});if(M.ot)xl.push({n:M.ot+' on target',x:Math.min(24,M.ot*4)});if(M.p>=4)xl.push({n:M.p+' passes completed',x:Math.min(24,Math.floor(M.p/2)*2)});if(M.tk)xl.push({n:M.tk+' tackle'+(M.tk>1?'s':''),x:Math.min(36,M.tk*6)});
+ if(ga===0&&(career.pos==='D'||career.pos==='M'))xl.push({n:'Clean sheet',x:25});if(rt>=8)xl.push({n:'Match rating '+rt.toFixed(1),x:Math.round((rt-7)*15)});
+ const lu=cAddXp(xl);
+ career.energy=cclamp(career.energy-Math.round((36-career.a.stam*.2)*(cPerk('b2b')?.6:1)),5,100);
+ career.morale=cclamp(career.morale+(r==='W'?9:r==='L'?-9:0)+goals*3,0,100);
+ career.fans=Math.max(0,career.fans+(r==='W'?2:r==='L'?-1:0)+goals*2);
+ career.cash+=career.wages+(r==='W'?150:0)+Math.floor(career.fans*4);
+ career.res.push({opp:o,gf,ga,r,g:goals,rt:+rt.toFixed(1)});
+ career.last={w,r,gf,ga,opp:o,goals,rt:+rt.toFixed(1),xl,lu,dm:career.morale-old.m,de:career.energy-old.e,df:career.fans-old.f,dc:career.cash-old.c};
+ career.news.unshift(r==='W'?'Win over '+CT[o].n+' '+gf+'–'+ga+(goals?' · you scored '+goals:'')+'.':r==='L'?'Beaten by '+CT[o].n+' '+gf+'–'+ga+'. Bounce back next week.':'Draw with '+CT[o].n+' '+gf+'–'+ga+'.');career.news=career.news.slice(0,6);
+ career.energy=cclamp(career.energy+14,0,100);career.week++;career.did={tr:0,me:0};
+ if(career.week>career.maxWeeks)career.ended=true;careerSave()}
+// training: gives xp, and sometimes a point in the stat you focus on
+function cTrain(k,prem){if(career.did.tr)return;const cost=prem?500:0;if(prem&&career.cash<cost)return;let x,msg;
+ if(k==='rest'){career.energy=cclamp(career.energy+40,0,100);career.morale=cclamp(career.morale+3,0,100);x=5;msg='😴 Rest day. Energy back up. +5 XP'}
+ else{if(career.energy<20){crNote='Too tired to train. Rest first.';menu('careerTraining');return}
+  x=prem?45:20;const b=career.a[k],gain=Math.random()<(prem?.65:.3)&&b<99;if(gain)career.a[k]++;career.energy=cclamp(career.energy-(prem?28:20),0,100);msg='💪 '+CATT.find(z=>z[0]===k)[1]+' session · +'+x+' XP'+(gain?' · +1 '+CATT.find(z=>z[0]===k)[1]:'')}
+ const lu=cAddXp([{n:'Training',x}]);if(lu.length)msg+=' · ⭐ LEVEL '+career.lvl+'! +'+lu.reduce((s,l)=>s+l.sp,0)+' skill points';
+ crNote=msg;career.cash-=cost;career.did.tr=1;career.rating=careerOvr(career.a,career.pos);careerSave();menu('careerTraining')}
+// interviews
+const CMEDIA=[{id:'hum',ic:'🙏',n:'Stay humble',d:'Credit the team. Safe.',m:[3,1,0]},{id:'con',ic:'😎',n:'Talk big',d:'Say you will win the league. Fans love it, or it backfires.',m:[6,4,25]},{id:'bad',ic:'🔥',n:'Stir things up',d:'Poke the rivals. Big fan buzz, big risk.',m:[-2,9,40]}];
+function cMedia(id){if(career.did.me)return;const m=CMEDIA.find(x=>x.id===id),bad=Math.random()*100<m.m[2];let mo=m.m[0],f=m.m[1],c=0;
+ if(bad){mo=-8;f=Math.round(f*-.4);crNote='📰 It backfired: the press turned on you.'}else{c=id==='hum'?0:150;crNote='📰 '+(id==='hum'?'Good press. Fans like you.':'It landed. Sponsors noticed.')}
+ career.morale=cclamp(career.morale+mo,0,100);career.fans=Math.max(0,career.fans+f);career.cash+=c;career.did.me=1;careerSave();menu('careerMedia')}
+function cRole(p){if(p===career.pos)return;career.pos=p;career.arch=CSTY[p][0].id;career.rating=careerOvr(career.a,p);crNote='Role changed to '+CPOS[p].n+' · playstyle '+CSTY[p][0].n;careerSave();menu('careerTactics')}
+function cStyle(id){career.arch=id;careerSave();menu('careerTactics')}
+function cForm(i){career.form=i;careerSave();menu('careerTactics')}
+// transfers
+const cWin=()=>career.week===1||career.week===4||career.ended;
+const cNeedOvr=i=>Math.max(0,career.tov[i]-24-Math.min(8,Math.floor(career.fans/10)));
+const cOffer=i=>{const need=cNeedOvr(i),want=career.rating>=need,w=Math.round(career.wages*(.85+career.tov[i]/90)+career.rating*3);return{i,want,w,bonus:Math.round(career.rating*10+career.fans*10),need}};
+function cSign(i){if(!cWin()||i===career.team)return;const o=cOffer(i);if(!o.want)return;career.team=i;career.wages=o.w;career.cash+=o.bonus;career.contract=3;career.morale=cclamp(career.morale+10,0,100);career.news.unshift('Signed for '+CT[i].n+'.');crNote='✍️ Welcome to '+CT[i].n+'. Signing bonus $'+o.bonus;careerSave();menu('careerTransfer')}
+// season end
+function cAwards(){const st=cStand(),pos=st.findIndex(x=>x.i===career.team)+1,best=Math.max(...career.stk),gb=career.goals>=best&&career.goals>0,champ=pos===1,out=[];
+ if(champ)out.push({ic:'🏆',n:'League Champions',t:150});if(gb)out.push({ic:'👟',n:'Golden Boot',t:100});if(career.rating>=72)out.push({ic:'⭐',n:'Team of the Season',t:60});if(champ&&gb&&career.rating>=75)out.push({ic:'🥇',n:"Ballon d'Or",t:250});
+ return{pos,out,best}}
+function careerNext(){const A=cAwards();let tk=0;A.out.forEach(a=>{tk+=a.t;career.trophies.push(a.n+' · S'+career.season)});if(tk){prof.tokens+=tk;persist()}
+ career.hist.push({s:career.season,team:career.team,pos:A.pos,g:career.goals,ovr:career.rating});
+ career.age++;if(career.age>=31)['pace','stam'].forEach(k=>career.a[k]=cclamp(career.a[k]-1-(Math.random()<.5?1:0),25,99));
+ career.rating=careerOvr(career.a,career.pos);career.contract--;if(career.contract<=0){career.contract=3;career.wages=Math.round(career.wages*1.12+career.rating*3);career.news.unshift('Contract renewed: $'+career.wages+' a week.')}
+ career.tov=career.tov.map(v=>cclamp(v+Math.round((Math.random()-.5)*5),62,86));career.season++;career.energy=100;
+ const lu=cAddXp([{n:'Season',x:30+A.out.length*30}]);
+ cNewSeason();career.news.unshift(tk?'Season '+(career.season-1)+' rewards: +'+tk+' 🪙':'Season '+career.season+' begins.');career.news=career.news.slice(0,6);careerSave();menu('careerHub')}
+function careerQuit(){career.active=false;careerSave();menu('main')}
+function careerRetire(){menu('careerLegacy')}
+function careerErase(){careerWipe();career=cblank();menu('careerSetup')}
+// ---- career screens ----
+const cBar=(v,cls)=>`<span class="cbar ${cls||''}"><i style="width:${cclamp(v,0,100)}%"></i></span>`;
+const cCol=v=>v>=80?'gH':v>=60?'gM':'gL';
+function cTop(back,title,sub){const toast=crNote?`<div class="cr-toast">${crNote}</div>`:'';crNote='';
+ return`<div class="cr-top"><button class="bk" onclick="${back}">‹ ${back.includes('careerHub')?'Hub':'Menu'}</button><div class="cr-tt"><h1>${title}</h1>${sub?'<small>'+sub+'</small>':''}</div><div class="cr-wal"><span>💵 $${career.cash.toLocaleString()}</span><span>👥 ${career.fans}K</span></div></div>${toast}`}
+function cPlayerCard(){const t=CT[career.team],P=CPOS[career.pos];
+ return`<div class="pcard" style="--a:${t.a};--b:${t.b}"><div class="pc-h"><div class="pc-o"><b>${career.rating}</b><small>${career.pos==='F'?'ST':career.pos==='W'?'WG':career.pos==='M'?'CM':'CB'}</small>${crest(career.team,30)}</div><canvas id="cpav" width="120" height="158"></canvas></div>
+ <div class="pc-n">${esc(career.name)}</div><div class="pc-s">${cSty(career.pos,career.arch).n} · Age ${career.age} · ${t.n}</div>
+ <div class="pc-x"><span>LVL ${career.lvl}</span>${cBar(career.xp/cNeedXp(career.lvl)*100,'gX')}<small>${career.xp}/${cNeedXp(career.lvl)}</small></div>${career.sp?`<button class="spb" onclick="menu('careerSkills')">⭐ ${career.sp} skill point${career.sp>1?'s':''} to spend</button>`:''}
+ <div class="pc-a">${CATT.map(([k,n,ic])=>`<div class="pa"><span>${ic} ${n}</span><b class="${cCol(career.a[k])}">${career.a[k]}</b>${cBar(career.a[k],cCol(career.a[k]))}</div>`).join('')}</div>
+ <div class="pc-m"><div><span>Energy</span>${cBar(career.energy,career.energy<40?'gL':'gM')}</div><div><span>Morale</span>${cBar(career.morale,career.morale<30?'gL':career.morale>70?'gH':'gM')}</div></div></div>`}
+function cFixture(){const o=cOpp(),t=CT[o],me=CT[career.team],st=cclamp(Math.round((career.tov[o]-62)/4),1,5);
+ return`<div class="fixc"><small class="cr-k">WEEK ${career.week} OF ${career.maxWeeks} · LEAGUE MATCH</small><div class="fx"><div class="fxt">${crest(career.team,64)}<b>${me.n}</b><small>OVR ${career.tov[career.team]}</small></div><div class="vs">VS</div><div class="fxt">${crest(o,64)}<b>${t.n}</b><small>OVR ${career.tov[o]}</small></div></div>
+ <div class="chips"><span>${'★'.repeat(st)+'☆'.repeat(5-st)} difficulty</span><span>${LVN[cclamp(Math.round((career.tov[o]-62)/3.5),0,6)].n} CPU</span><span>${career.energy<40?'⚠ Tired':'Fit'}</span></div>
+ <button class="big cr-play" onclick="playCareerMatch()">▶ Play match</button></div>`}
+function cTimeline(){let h='';for(let w=0;w<career.maxWeeks;w++){const r=career.res[w],cur=w===career.week-1&&!career.ended;h+=`<span class="tl ${r?r.r:''}${cur?' cur':''}"><b>${r?r.r:w+1}</b><small>${r?r.gf+'–'+r.ga:cur?'NEXT':''}</small></span>`}return`<div class="tls">${h}</div>`}
+function cTable(){const st=cStand();return`<table class="ctb"><tr><th></th><th>Club</th><th>P</th><th>GD</th><th>Pts</th></tr>${st.map((r,k)=>`<tr class="${r.i===career.team?'me':''}"><td>${k+1}</td><td>${crest(r.i,16)} ${CT[r.i].n}</td><td>${r.p}</td><td>${r.gf-r.ga>0?'+':''}${r.gf-r.ga}</td><td><b>${r.pts}</b></td></tr>`).join('')}</table>`}
+function cScorers(){const l=CT.map((t,i)=>({n:t.st,i,g:career.stk[i]})).concat([{n:career.name,i:career.team,g:career.goals,me:1}]).sort((a,b)=>b.g-a.g).slice(0,4);
+ return`<div class="sc">${l.map((s,k)=>`<div class="${s.me?'me':''}"><span>${k+1}</span>${crest(s.i,16)}<b>${esc(s.n)}</b><em>${s.g}</em></div>`).join('')}</div>`}
+function cTile(ic,n,d,v,done){return`<button class="tile${done?' done':''}" onclick="menu('${v}')"><span class="ti">${ic}</span><b>${n}</b><small>${d}</small></button>`}
+function careerDrawAv(){const c=$('cpav');if(c)prev(c,skinById(prof.eq),0,0)}
+function careerHtml(v){
+ const t=CT[career.team];
+ if(v==='careerSetup'){const sv=careerLoad();
+  return`<div class="sub wide cr"><div class="cr-top"><button class="bk" onclick="menu('main')">‹ Back</button><div class="cr-tt"><h1>⚽ Player Career</h1><small>Create a player and play a season</small></div></div>
+  ${sv?`<div class="cont"><div class="cont-l">${crest(sv.team,46)}<div><b>${esc(sv.name)}</b><small>${CPOS[sv.pos].n} · OVR ${sv.rating} · ${CT[sv.team].n} · Season ${sv.season} · Week ${Math.min(sv.week,sv.maxWeeks)}/${sv.maxWeeks}</small></div></div><button class="big" onclick="careerContinue()">Continue ›</button></div>`:''}
+  <div class="cr-grid2"><div class="cr-card"><small class="cr-k">1 · YOUR PLAYER</small><input class="cin" maxlength="14" value="${esc(cs.name)}" oninput="cs.name=this.value" placeholder="Player name"><canvas id="cpav" width="120" height="158" class="cavs"></canvas><small>Wears the skin you have equipped.</small></div>
+  <div class="cr-card"><small class="cr-k">2 · POSITION</small><div class="opt4">${Object.keys(CPOS).map(k=>`<button class="op${cs.pos===k?' on':''}" onclick="cs.pos='${k}';cs.arch=CSTY['${k}'][0].id;menu('careerSetup')"><span>${CPOS[k].ic}</span><b>${CPOS[k].n}</b><small>${CPOS[k].d}</small></button>`).join('')}</div>
+  <small class="cr-k">3 · PLAYSTYLE</small><div class="opt4 s">${CSTY[cs.pos].map(x=>`<button class="op${cs.arch===x.id?' on':''}" onclick="cs.arch='${x.id}';menu('careerSetup')"><b>${x.n}</b><small>${x.d}</small>${cs.arch===x.id?'<em class="perk">★ '+x.perk+'</em>':''}</button>`).join('')}</div></div></div>
+  <div class="cr-card"><small class="cr-k">4 · CHOOSE YOUR CLUB</small><div class="clubs">${CT.map((c,i)=>`<button class="club${cs.team===i?' on':''}" onclick="cs.team=${i};menu('careerSetup')">${crest(i,40)}<b>${c.n}</b><small>OVR ${c.ovr} · ${c.ovr>=76?'Title contender':c.ovr>=70?'Mid-table':'Underdog'}</small></button>`).join('')}</div></div>
+  <div class="cr-foot"><span>${(()=>{const a=CPOS[cs.pos].a,m=cSty(cs.pos,cs.arch).m;return'Starting OVR '+careerOvr(Object.fromEntries(CATT.map((x,i)=>[x[0],a[i]+m[i]])),cs.pos)+' · a rookie: earn XP to grow'})()}</span><button class="big" onclick="${sv?"if(confirm('Starting a new career replaces your saved one. Continue?'))":''}startCareer()">Start career ▶</button></div></div>`}
+ if(v==='careerHub'){
+  if(career.ended){const A=cAwards(),st=cStand();
+   return`<div class="sub wide cr">${cTop('careerQuit()','Season '+career.season+' review','Final table and awards')}
+   <div class="cr-grid2"><div class="cr-card"><small class="cr-k">FINAL TABLE</small>${cTable()}</div><div class="cr-card"><small class="cr-k">YOUR SEASON</small><div class="big-n"><b>${A.pos}${['st','nd','rd'][A.pos-1]||'th'}</b><span>place</span></div><div class="chips"><span>${career.w}W ${career.d}D ${career.l}L</span><span>${career.goals} goals</span><span>OVR ${career.rating}</span></div>
+   <small class="cr-k">AWARDS</small>${A.out.length?A.out.map(a=>`<div class="aw"><span>${a.ic}</span><b>${a.n}</b><em>+${a.t} 🪙</em></div>`).join(''):'<p class="mut">No awards this time. Win the league or the Golden Boot (most goals: ${A.best}).</p>'}
+   <button class="big" onclick="careerNext()">Start season ${career.season+1} ▶</button><button class="mini" onclick="careerRetire()">Retire</button></div></div></div>`}
+  return`<div class="sub wide cr">${cTop('careerQuit()',esc(career.name)+' · '+t.n,'Season '+career.season+' · '+CPOS[career.pos].n)}
+  <div class="cr-hub"><div class="cr-l">${cPlayerCard()}</div>
+  <div class="cr-c">${cFixture()}${cTimeline()}
+   <div class="tiles">${cTile('🏋️','Training',career.did.tr?'Done this week':'1 session left','careerTraining',career.did.tr)}${cTile('🔁','Transfers',cWin()?'Window open':'Opens week 4','careerTransfer',!cWin())}${cTile('🎤','Interview',career.did.me?'Done this week':'Boost morale','careerMedia',career.did.me)}${cTile('⭐','Skills',career.sp?career.sp+' points!':'Level '+career.lvl,'careerSkills',!career.sp)}${cTile('📋','Tactics','Playstyle & shape','careerTactics')}</div>
+   <div class="news"><small class="cr-k">NEWS</small>${career.news.slice(0,3).map(n=>`<p>• ${n}</p>`).join('')}</div></div>
+  <div class="cr-r"><div class="cr-card"><small class="cr-k">LEAGUE TABLE</small>${cTable()}</div><div class="cr-card"><small class="cr-k">TOP SCORERS</small>${cScorers()}</div>
+  <div class="cr-card stat"><div><b>${career.goals}</b><small>Goals</small></div><div><b>${career.apps}</b><small>Apps</small></div><div><b>${career.w}-${career.d}-${career.l}</b><small>W-D-L</small></div><div><b>$${career.wages}</b><small>Weekly</small></div></div></div></div></div>`}
+ if(v==='careerTraining'){const d=career.did.tr;
+  return`<div class="sub narrow cr">${cTop("menu('careerHub')",'Training','One session a week')}<div class="cr-card"><p class="mut">Energy ${career.energy}%. Every session earns XP and may add a point to your focus stat. A camp ($500) earns more.</p>
+  ${CATT.map(([k,n,ic])=>`<div class="trow"><span class="ti">${ic}</span><div class="tg"><b>${n} <em class="${cCol(career.a[k])}">${career.a[k]}</em></b>${cBar(career.a[k],cCol(career.a[k]))}</div><button class="mini" ${d||career.energy<20?'disabled':''} onclick="cTrain('${k}',0)">Train</button><button class="mini gold" ${d||career.cash<500||career.energy<20?'disabled':''} onclick="cTrain('${k}',1)">Camp $500</button></div>`).join('')}
+  <button class="op wide" ${d?'disabled':''} onclick="cTrain('rest',0)"><b>😴 Rest day</b><small>+40 energy, +3 morale</small></button>${d?'<p class="mut">You have already trained this week.</p>':''}</div></div>`}
+ if(v==='careerMedia'){const d=career.did.me;
+  return`<div class="sub narrow cr">${cTop("menu('careerHub')",'Press interview','One a week')}<div class="cr-card"><p class="mut">A reporter asks about your season. What do you say?</p>
+  ${CMEDIA.map(m=>`<button class="op wide" ${d?'disabled':''} onclick="cMedia('${m.id}')"><span>${m.ic}</span><b>${m.n}</b><small>${m.d} · risk ${m.m[2]}%</small></button>`).join('')}${d?'<p class="mut">Already done this week.</p>':''}</div></div>`}
+ if(v==='careerTactics'){const fl=FORMS[5];
+  return`<div class="sub narrow cr">${cTop("menu('careerHub')",'Tactics','Role and formation')}<div class="cr-card"><small class="cr-k">YOUR ROLE</small><div class="opt4">${Object.keys(CPOS).map(k=>`<button class="op${career.pos===k?' on':''}" onclick="cRole('${k}')"><span>${CPOS[k].ic}</span><b>${CPOS[k].n}</b><small>OVR ${careerOvr(career.a,k)}</small></button>`).join('')}</div>
+  <small class="cr-k">PLAYSTYLE</small><div class="opt4 s">${CSTY[career.pos].map(x=>`<button class="op${career.arch===x.id?' on':''}" onclick="cStyle('${x.id}')"><b>${x.n}</b><small>${x.d}</small>${career.arch===x.id?'<em class="perk">★ '+x.perk+'</em>':''}</button>`).join('')}</div>
+  <small class="cr-k">TEAM FORMATION</small><div class="opts">${fl.map((f,i)=>`<button class="opt${(career.form||0)===i?' on':''}" onclick="cForm(${i})"><span class="pt">${formSvg(f)}</span><b class="nm">${f.n}</b><span class="ds">${f.d}</span></button>`).join('')}</div></div></div>`}
+ if(v==='careerTransfer'){
+  return`<div class="sub wide cr">${cTop("menu('careerHub')",'Transfer market',cWin()?'Window open':'Closed · reopens in week 4 and at season end')}<div class="cr-card"><p class="mut">Contract: ${career.contract} season${career.contract>1?'s':''} · $${career.wages} a week. Clubs want better players as they rise.</p><div class="clubs">${CT.map((c,i)=>{if(i===career.team)return`<div class="club cur">${crest(i,40)}<b>${c.n}</b><small>Your club</small></div>`;const o=cOffer(i);return`<button class="club" ${cWin()&&o.want?'':'disabled'} onclick="cSign(${i})">${crest(i,40)}<b>${c.n}</b><small>OVR ${career.tov[i]}</small><em>${o.want?'$'+o.w+'/wk + $'+o.bonus:'Needs OVR '+o.need+' (you '+career.rating+')'}</em></button>`}).join('')}</div></div></div>`}
+ if(v==='careerSkills'){const S=cSty(career.pos,career.arch);
+  return`<div class="sub narrow cr">${cTop("menu('careerHub')",'Skills','Spend skill points')}<div class="cr-card"><div class="lvl"><div><b>Level ${career.lvl}</b><small>${career.xp} / ${cNeedXp(career.lvl)} XP</small></div><div class="spn"><b>${career.sp}</b><small>skill points</small></div></div>${cBar(career.xp/cNeedXp(career.lvl)*100,'gX')}
+  <p class="mut">Earn XP by winning, scoring, shooting on target, completing passes, tackling and training. Each level gives 3 skill points (5 every 5th level). Costs rise past 70 and 85; your playstyle's stats are cheaper.</p>
+  ${CATT.map(([k,n,ic])=>{const c=cCost(k),fav=S.fav.includes(k);return`<div class="trow"><span class="ti">${ic}</span><div class="tg"><b>${n}${fav?' <small class="fv">★ playstyle</small>':''} <em class="${cCol(career.a[k])}">${career.a[k]}</em></b>${cBar(career.a[k],cCol(career.a[k]))}</div><button class="mini gold" ${career.sp<c||career.a[k]>=99?'disabled':''} onclick="cSpend('${k}')">+1 · ${c} pt${c>1?'s':''}</button></div>`}).join('')}
+  <div class="aw"><span>★</span><b>${S.n}: ${S.perk}</b></div></div></div>`}
+ if(v==='careerLegacy'){const T=career.tot;
+  return`<div class="sub narrow cr"><div class="cr-card legacy"><div class="trophy">🏅</div><h1>${esc(career.name)}</h1><p class="mut">${career.hist.length} season${career.hist.length===1?'':'s'} · peak OVR ${Math.max(career.rating,...career.hist.map(h=>h.ovr))}</p><div class="chips"><span>${T.g} goals</span><span>${T.apps} apps</span><span>${T.w}W ${T.d}D ${T.l}L</span></div>${career.trophies.length?career.trophies.map(x=>`<div class="aw"><span>🏆</span><b>${x}</b></div>`).join(''):'<p class="mut">No trophies yet.</p>'}<button class="big" onclick="careerErase()">New career</button><button class="mini" onclick="menu('careerHub')">Keep playing</button></div></div>`}
+ return null}
+function careerMenu(v,o){if(!/^career/.test(v))return false;state='menu';ambStop();if(v!=='careerSetup')career.active=true;const h=careerHtml(v);if(h===null)return false;o.innerHTML=h;setTimeout(careerDrawAv,0);return true}
+function careerOverHtml(){const L=career.last,t=CT[career.team],o=CT[L.opp],col=L.r==='W'?'win':L.r==='L'?'lose':'';
+ return`<div class="card2 res cr"><small class="cr-k">FULL TIME · WEEK ${career.week-1}</small><h1 class="${col}">${L.r==='W'?'Victory!':L.r==='L'?'Defeat':'Draw'}</h1><div class="fx">${crest(career.team,56)}<div class="score"><b>${L.gf}</b><i>–</i><b>${L.ga}</b></div>${crest(L.opp,56)}</div>
+ <div class="chips"><span>⭐ Rating ${L.rt}</span><span>⚽ ${L.goals} goal${L.goals===1?'':'s'}</span><span>😊 Morale ${L.dm>=0?'+':''}${L.dm}</span><span>👥 Fans ${L.df>=0?'+':''}${L.df}K</span><span>💵 +$${L.dc}</span></div>
+ <div class="xps"><small class="cr-k">XP EARNED +${L.xl.reduce((s,x)=>s+x.x,0)}</small>${L.xl.map(x=>`<div><span>${x.n}</span><b>+${x.x}</b></div>`).join('')}</div>${L.lu.map(u=>`<div class="lvup">⭐ LEVEL ${u.l} · +${u.sp} skill points</div>`).join('')}
+ ${result.rw?`<div class="tkn big2">+${result.rw.t} 🪙<small>${result.rw.note}</small></div>`:''}<div class="b"><button class="big" onclick="menu('careerHub')">${career.ended?'Season review ›':'Continue ›'}</button>${career.sp?`<button onclick="menu('careerSkills')">⭐ Spend ${career.sp} points</button>`:''}</div></div>`}
+
 let trophyScene=null;
-const foe=()=>NET?'Friend':tournament.active?TOURNEY_OPPONENTS[tournament.round]:'CPU';
-const foeWins=()=>NET?'Your friend wins':tournament.active?TOURNEY_OPPONENTS[tournament.round]+' wins':'CPU wins';
+const foe=()=>NET?'Friend':career.active?CT[career.opp].n:tournament.active?TOURNEY_OPPONENTS[tournament.round]:'CPU';
+const foeWins=()=>NET?'Your friend wins':career.active?CT[career.opp].n+' wins':tournament.active?TOURNEY_OPPONENTS[tournament.round]+' wins':'CPU wins';
 const matchBall=()=>ballById(online()?NET.cfg.ball:prof.ball);
 // match timer (full pitch only): halfMin 0 = off, otherwise 2 to 6 minutes per half
 let halfMin=0,timed=0,half=1,clock=0,lateT=0,PK=null;
@@ -1108,7 +1339,7 @@ function setDevice(d){phone=d==='phone';document.body.classList.toggle('phone',p
 function mkP(t,hum,sk){return{t,hum,x:0,y:0,vx:0,vy:0,fx:adir(t),fy:0,ph:0,ch:0,aim:0,sk,stun:0,spin:0,dash:0,slide:0,block:0,rec:0,cd:0,acd:0,dcd:0,sc:0,lunge:0,hx:0,hy:0,ct:0,recv:0,at:0,armT:0,wing:0,held:-9,role:'M',run:0}}
 function mkG(side,t){return{x:side>0?GR-22:GL+22,y:CY,side,t,col:t===0?'#19d3e6':'#ff8a00',ph:0,dive:0,cd:0,fx:-side,fy:0,ch:0,vx:0,vy:0,r:0}}
 function switchTo(m){if(career.active&&m&&m.t===0&&TM[0]&&TM[0][0])m=TM[0][0];if(m===P&&(!career.active||(P&&P.hum)))return;const a=P?P.aim:0;if(P&&P!==m){P.hum=false;P.ch=0}m.hum=true;m.aim=a;P=m}
-function setHolder(h){if(h){if(B.pt!=null){if(h.t===B.pt)ST.t[h.t].pc++;B.pt=null}lastKick=h;B.lob=null;B.curve=0;B.isShot=false;if(h.t!==lastTouch&&inBox(B))needClear=true;lastTouch=h.t;if(humanTeam(h.t)&&!h.hum&&state==='play'&&!(career.active&&h.t===0))ctl(h.t,()=>switchTo(h))}holder=h}
+function setHolder(h){if(h){if(B.pt!=null){if(h.t===B.pt)ST.t[h.t].pc++;if(career.active&&h.t===0&&lastKick===TM[0][0]&&h!==lastKick)career.m.p++;B.pt=null}lastKick=h;B.lob=null;B.curve=0;B.isShot=false;if(h.t!==lastTouch&&inBox(B))needClear=true;lastTouch=h.t;if(humanTeam(h.t)&&!h.hum&&state==='play'&&!(career.active&&h.t===0))ctl(h.t,()=>switchTo(h))}holder=h}
 function newMatch(){FX=newFx();layout();ST=mkST();foulCount=[0,0];foulSpot=null;const k=MODES[modeI].k,hs=skinById(prof.eq);PL=[];TM[0]=[];TM[1]=[];{const fl=FORMS[k];formT=fl?[Math.min(formSel[k],fl.length-1),online()?Math.min(formSel[k],fl.length-1):Math.random()*fl.length|0]:[0,0]}
  for(let t=0;t<2;t++)for(let i=0;i<k;i++){let sk=hs;if(t){do{sk=SKINS[Math.random()*SKINS.length|0]}while(sk===hs)}const p=mkP(t,false,sk);if(career.active&&t===0){if(i===0){p.hum=true;p.role=career.pos;p.sk=Object.assign({},p.sk,{n:career.name});}else{p.hum=false;}}TM[t].push(p);PL.push(p)}
  if(online())for(const p of PL)p.sk=skinById(NET.cfg.skins[p.t]);
@@ -1194,6 +1425,7 @@ function quitMatch(){if(NET){netLeave();return}if((ST.f>900||PK)&&(state==='paus
 let result=null;
 function over(pw){ambStop();sfx('end');const w=pw===undefined?sc[0]>sc[1]:pw===0;let rw=w?reward():null;const el=recordMatch(w,rw);setTimeout(()=>sfx(w?'win':'lose'),900);
  if(isHost())NET.win=w?0:1;
+ if(career.active){careerFinish(w,sc.slice());state='over';result={w,rw,el,cr:1};menu('over');return}
  if(tournament.active){recordTournamentBracketMatch(w);
   if(w&&tournament.round<3){state='tourneyNext';result={w,rw,el,tournamentRound:tournament.round};menu('tourneyNext');return}
   const champion=w&&tournament.round===3;
@@ -1203,7 +1435,7 @@ function over(pw){ambStop();sfx('end');const w=pw===undefined?sc[0]>sc[1]:pw===0
   if(champion){trophyScene={t:0,done:false};state='trophy';$('ov').style.display='none';return}
   state='over';menu('over');return}
  state='over';result={w,rw,el};menu('over')}
-function overHtml(){const{w,rw,el}=result;
+function overHtml(){const{w,rw,el}=result;if(career.active&&result.cr)return careerOverHtml();
  const r0=el?rankOf(el.e0):null,r1=el?rankOf(el.e1):null,eloH=el?'<div class="eloline '+(el.d>0?'up':'dn')+'"><b>'+r1[2]+' '+el.e1+' Elo</b> <span>'+(el.d>0?'+':'')+el.d+'</span><small>'+(r0[1]!==r1[1]?(el.d>0?'Promoted to ':'Dropped to ')+r1[1]:r1[1])+'</small></div>':'';
  const btns=career.active?'<button class="big" onclick="career.week++;menu(\'careerHub\')">Continue Career</button>':result.tournamentComplete?'<button class="big" onclick="startTournament()">Play another tournament</button><button onclick="leaveTournament()">Main menu</button>':result.tournamentRound!==undefined?'<button class="big" onclick="startTournamentRound()">Next round</button><button onclick="leaveTournament()">Quit tournament</button>':!NET?'<button class="big" onclick="start(lvl)">Play again</button><button onclick="menu(\'main\')">Main menu</button>'
   :(NET.host?'<button class="big" onclick="start(lvl)"'+(away()?' disabled':'')+'>Rematch</button><button onclick="netLobby()">Change game</button>':'')+'<button onclick="netLeave()">Leave room</button>';
@@ -1280,7 +1512,7 @@ function foul(defender,carrier,slide){if(!foulsEnabled()||!carrier)return false;
 function foulChance(p,carrier,slide,prob){if(foulsEnabled()&&carrier&&carrier.t!==p.t&&Math.random()<prob)return foul(p,carrier,slide);return false;}
 
 const mul=p=>(p.dash>0?(p.hum?1.7:1.5):p.spin>0?(p.hum?1.15:1.1):1)*(p.block>0?.35:1)*(p.rec>0?.4:1)*(p.stun>0?.3:1);
-function step(p,ix,iy,sp){if(p.fall>0){ix=iy=0}const m0=Math.hypot(ix,iy);if(m0>1){ix/=m0;iy/=m0}
+function step(p,ix,iy,sp){const m0=Math.hypot(ix,iy);if(m0>1){ix/=m0;iy/=m0}
  const ac=MAPS[mapI].ac||.2;sp*=MAPS[mapI].sm||1;p.vx+=(ix*sp-p.vx)*ac;p.vy+=(iy*sp-p.vy)*ac;
  p.x=clamp(p.x+p.vx,GL+10,GR-12);p.y=clamp(p.y+p.vy,PY0+14,PY1);
  p.ph+=Math.hypot(p.vx,p.vy)*.18;if(p.at>0)p.at--;
@@ -1288,7 +1520,7 @@ function step(p,ix,iy,sp){if(p.fall>0){ix=iy=0}const m0=Math.hypot(ix,iy);if(m0>
 let mk=0;
 const shotCenter=.86,YEL=.12,ORG=.26;
 const aiCharge=s=>{const e=(Math.random()+Math.random()-1)*s;let q=shotCenter+e;if(q>1)q=shotCenter-Math.abs(e);return Math.max(.2,q)};
-function greenWidth(p){const d=Math.hypot(goalX(p.t)-p.x,CY-p.y),boxDepth=full?130:170;return d<boxDepth?.22:d<220?.10:.05}
+function greenWidth(p){const d=Math.hypot(goalX(p.t)-p.x,CY-p.y),boxDepth=full?130:170;return cGreen(p)*(d<boxDepth?.22:d<220?.10:.05)}
 function shotGrade(p,charge){const w=greenWidth(p),err=Math.abs(charge-shotCenter);if(err<=w/2)return'green';if(err<=w/2+YEL)return'yellow';if(err<=w/2+ORG)return'orange';return'red'}
 function aimDir(p){let dx=p.fx,dy=p.fy;if(p.hum){dx=goalX(p.t)-p.x;dy=CY-p.y}const l=Math.hypot(dx,dy)||1;return[dx/l,dy/l]}
 // Curled shots: simulate the ball the same way ballStep moves it, then find the launch angle that lands it on the target.
@@ -1314,14 +1546,14 @@ function shoot(p,pw){
  else if(grade==='orange'&&Math.random()<.90){targetY=Math.random()<.5?GY0-7:GY1+7;say('ORANGE — WIDE')}
  else if(grade==='yellow'&&Math.random()<.65){targetY=Math.random()<.5?GY0-4:GY1+4;say('YELLOW — OFF TARGET')}
  else say((style==='normal'?'':style.toUpperCase()+' — ')+grade.toUpperCase()+'!');
- ST.t[p.t].sh++;if(targetY>GY0&&targetY<GY1)ST.t[p.t].ot++;B.pt=null;
+ ST.t[p.t].sh++;if(targetY>GY0&&targetY<GY1){ST.t[p.t].ot++;if(career.active&&p===TM[0][0])career.m.ot++}B.pt=null;
  a=[dr,(targetY-B.y)/d];
  // Shot pace scales with distance and timing grade: clean long shots are driven,
  // while mistimed shots are weak and may roll out before reaching the goal.
  const distToGoal=Math.abs(gx-B.x);
  const farBoost=distToGoal>260?1.45:distToGoal>170?1.22:1;
  const gradeSpeed=grade==='green'?1.35:grade==='yellow'?.82:grade==='orange'?.48:.30;
- const sp=(4.5+8*clamp(p.hum?pw:.8,.2,1))*farBoost*gradeSpeed;
+ const sp=(4.5+8*clamp(p.hum?pw:.8,.2,1))*farBoost*gradeSpeed*cPow(p);
  sfx('kick',pw,p.hum?1:.7);B.lob=null;B.vx=a[0]*sp;B.vy=a[1]*sp;
  B.curve=0;if(style!=='normal'){const cs=curveShot(targetY,sp,gx,dr,style==='trivela'?.45+.25*clamp((sdist-235)/150,0,1):.28+.3*clamp(alpha-.3,0,.6),sS);if(cs){B.vx=Math.cos(cs.th)*sp;B.vy=Math.sin(cs.th)*sp;B.curve=cs.cv}}
  B.greenShot=grade==='green';B.shotGrade=grade;B.isShot=true;B.shotSpeed=sp;B.z=0;B.vz=style==='trivela'?4.8:(style==='finesse'&&Math.random()<.5)?3.6:(grade!=='red'&&Math.random()<.32)?4.8:0;
@@ -1332,7 +1564,7 @@ function pass(p,dir){let best=null,bs=-9;
  if(!best)return false;
  ST.t[p.t].pa++;B.pt=p.t;
  const L=leadPass(B.x,B.y,best,clamp(6.5+dist(best,B)*.012,7,11.5));
- B.lob=null;B.curve=0;B.isShot=false;B.vx=L.vx;B.vy=L.vy;kick=10;holder=null;lastTouch=p.t;best.recv=Math.max(60,L.T+25);sfx('pass',0,p.hum?1:.6);if(p.hum&&!career.active)ctl(p.t,()=>switchTo(best));return true}
+ cPassErr(p,L);B.lob=null;B.curve=0;B.isShot=false;B.vx=L.vx;B.vy=L.vy;kick=10;holder=null;lastTouch=p.t;best.recv=Math.max(60,L.T+25);sfx('pass',0,p.hum?1:.6);if(p.hum&&!career.active)ctl(p.t,()=>switchTo(best));return true}
 const callout=(p,t)=>{if(p.hum)ctl(p.t,()=>say(t));else{p.ct=40;p.cx=t}};
 
 function ballStep(){
@@ -1348,17 +1580,17 @@ function ballStep(){
    const R=20;
    if(!holder){if(B.z<12){let b=null,bd=R;for(const p of PL){const d=dist(p,B);if(d<bd){bd=d;b=p}}if(b)setHolder(b)}}
    else{
-    let o=null,od=R;for(const q of PL)if(q.t!==holder.t&&!(q.fall>0)){const d=dist(q,B);if(d<od){od=d;o=q}}
+    let o=null,od=R;for(const q of PL)if(q.t!==holder.t){const d=dist(q,B);if(d<od){od=d;o=q}}
     if(o)holder.sc++;else holder.sc=Math.max(0,holder.sc-2);
     if(holder.spin>0||(o&&o.stun>0))holder.sc=0;
-    const need=o?(o.hum?10:holder.hum?Math.round(30-12*LV[lvl].re):Math.round(26-8*LV[lvl].re)):99;
-    if(o&&holder.sc>need){holder.sc=0;ST.t[o.t].tk++;setHolder(o)}
+    let need=o?(o.hum?10:holder.hum?Math.round(30-12*LV[lvl].re):Math.round(26-8*LV[lvl].re)):99;if(career.active&&o)need=cNeed(need,holder,o);
+    if(o&&holder.sc>need){holder.sc=0;ST.t[o.t].tk++;if(career.active&&o===TM[0][0])career.m.tk++;setHolder(o)}
     if(holder&&dist(holder,B)>36)holder=null;
     if(o&&holder&&holder.sc>need&&o.t!==holder.t&&foulChance(o,holder,false,.08)){return}
    }
    if(holder){
     for(const g of GKS)if(dist(g,B)<13&&(!full||g.t!==holder.t)){save(g);return}
-    const h=holder;B.x+=(h.x+h.fx*15-B.x)*.4;B.y+=(h.y+h.fy*6-B.y)*.4;B.vx=h.vx;B.vy=h.vy;return}
+    const h=holder;B.x+=(h.x+h.fx*15-B.x)*.4;B.y+=(h.y+h.fy*6-B.y)*.4;B.vx=h.vx;B.vy=h.vy;cTouch(h);return}
   }
  }
  if(!B.lob&&B.curve){const cv=B.curve;B.vx-=B.vy*cv*.025;B.vy+=B.vx*cv*.025;B.curve*=.985;if(Math.abs(B.curve)<.005)B.curve=0}
@@ -1416,22 +1648,7 @@ function goalie(g){const L=LV[lvl];let ty=CY;g.r--;
    if(yA>GY0-14&&yA<GY1+14&&Math.abs(dy)<R+28){const reach=Math.sign(dy||1)*Math.min(Math.abs(dy),R+6);startDive(g,36,B.greenShot?reach*.75:reach)}}}
 }
 
-// ankle breakers: use a skill right in front of a defender, and if he commits to a tackle in that moment he can be broken.
-// Distance and timing matter, and the odds depend on the difficulty, so it works often enough to be fun but never every time.
-const ANK_H=[.85,.75,.65,.55,.45,.38,.3],ANK_C=[.2,.28,.36,.44,.52,.6,.66];
-function bait(p,k){p.bait=30;p.baitK=k;p.baitId=(p.baitId||0)+1}
-function fallOver(d,a){d.fall=80;d.fk=Math.random()<.5?'split':'fall';d.fd=Math.random()<.5?-1:1;d.stun=80;d.slide=0;d.block=0;d.lunge=0;d.ct=70;d.cx='ANKLES BROKEN!';
- a.dash=26;a.bait=0;if(a.hum)ctl(a.t,()=>say('ANKLE BREAKER!'));else{a.ct=60;a.cx='ANKLE BREAKER!'}if(d.hum)ctl(d.t,()=>say('ANKLES BROKEN!'));sfx('tackle');sfx('an','burst');sfx('cheer');
- for(let i=0;i<10;i++)mkp(FX,{x:d.x+rr(-6,6),y:d.y+rr(-2,2),vx:rr(-1.6,1.6),vy:rr(-1.4,-.2),g:.02,d:.94,c:pick(['#e8e1cf','#cfc7b2','#ffffff']),s:rr(2,4),grow:.2,a0:.7,life:rr(20,34)})}
-function ankleCheck(d,a){if(!(a.bait>0)||d.fall>0||d.akId===a.baitId)return false;
- const dx=d.x-a.x,dy=d.y-a.y,m=Math.hypot(dx,dy)||1;if(m<14||m>50||(dx*a.fx+dy*a.fy)/m<.35)return false;
- d.akId=a.baitId;let ch=a.hum&&d.hum?.5:a.hum?ANK_H[lvl]:ANK_C[lvl];if(m<22||m>40)ch-=.15;if(a.bait<10)ch-=.2;ch=clamp(ch,.08,.92);
- if(Math.random()<ch){fallOver(d,a);return true}
- if(a.hum)ctl(a.t,()=>say('READ IT!'));return false}
-function fallPose(p){if(!(p.fall>0))return null;const t=80-p.fall,k=t<12?ez(t/12):t<60?1:1-ez((t-60)/20),sd=p.fd||1,w=Math.sin(t*.7)*(1-k)*8;
- if(p.fk==='split')return{s:24*k,sq:1-.42*k,hop:0,lean:0,arm:[[-17*k-4,-20],[17*k+4,-20]]};
- return{s:6+w,hop:-16*k,rot:sd*1.5*k,lean:0,foot:[6+w,-8*k],arm:[[-14,-30],[14,-30-w]]}}
-function aiSkill(p){const op=TM[1-p.t],m=Math.random(),nc=needClear&&inBox(B);p.ct=50;bait(p,'ai');
+function aiSkill(p){const op=TM[1-p.t],m=Math.random(),nc=needClear&&inBox(B);p.ct=50;
  if(m<.3){anim(p,'burst',22);p.dash=22;p.cx='BURST!'}
  else if(m<.55){anim(p,'spin',28);p.spin=28;p.cx='SPIN!'}
  else if(m<.8||nc){anim(p,'fake',24);for(const o of op)if(dist(o,p)<65)o.stun=22;p.cx='FAKE SHOT!'}
@@ -1497,8 +1714,8 @@ function ai(p){const L=LV[lvOf(p.t)],dr=adir(p.t),tm=TM[p.t],op=TM[1-p.t],ags=dr
   else if(chase){ix=B.x+B.vx*8-p.x;iy=B.y+B.vy*8-p.y}
   else if(dp&&dp.m<3){ix=dp.x-p.x;iy=dp.y-p.y;sp*=dp.sp;if(dp.m===1)p.lunge=0}
   else if(holder&&holder.t!==p.t&&(p===tm.reduce((a,m)=>dist(m,holder)<dist(a,holder)?m:a,tm[0])||(full&&TS[p.t].pr>.12&&tm.filter(m=>dist(m,holder)<dist(p,holder)).length<=Math.round(TS[p.t].pr*2)))){
-   if(p.lunge>0){p.lunge--;ix=B.x-p.x;iy=B.y-p.y;if(holder.bait>0)ankleCheck(p,holder)}
-   else{if(holder.bait>0&&holder.hum&&dist(p,holder)<56&&Math.random()<[.09,.08,.07,.06,.05,.04,.03][lvOf(p.t)])p.lunge=22;else if(Math.random()<.004+.01*L.re+(full?TS[p.t].pr*.02:0)+(dp&&dp.m===3?.03:0))p.lunge=25;const gx=own-holder.x,gy=CY-holder.y,l=Math.hypot(gx,gy)||1,sw=Math.sin(tick*.06+idx*2)*16;
+   if(p.lunge>0){p.lunge--;ix=B.x-p.x;iy=B.y-p.y}
+   else{if(Math.random()<.004+.01*L.re+(full?TS[p.t].pr*.02:0)+(dp&&dp.m===3?.03:0))p.lunge=25;const gx=own-holder.x,gy=CY-holder.y,l=Math.hypot(gx,gy)||1,sw=Math.sin(tick*.06+idx*2)*16;
     ix=holder.x+gx/l*42+(-gy/l)*sw-p.x;iy=holder.y+gy/l*42+(gx/l)*sw-p.y;sp*=.85+(full?.2*TS[p.t].pr:0)+(dp&&dp.m===3?.12:0)}
   }else if(p.run>0){ix=p.rx-p.x;iy=p.ry-p.y;sp*=1.2}else if(boxRun(p)){const r=boxRun(p);ix=(r[0]-p.x)/14;iy=(r[1]-p.y)/14}else{
    if(p.tt<=0||p.tx===undefined){pickSpot(p,has);p.tt=50+Math.random()*60|0}
@@ -1586,8 +1803,7 @@ function boxRun(p){const src=holder&&holder!==p&&holder.t===p.t&&wideSpot(holder
 const say=t=>{skTxt=t;skT=50};
 const anim=(p,n,t)=>{p.an=n;p.at=p.ad=t;sfx('an',n,p.hum?1:.5)};
 function defend(c){
- if(P.dcd>0||holder===P||P.slide>0||P.block>0||P.fall>0)return;
- if((c==='KeyR'||c==='KeyT')&&holder&&holder.t!==P.t&&ankleCheck(P,holder)){P.dcd=60;return}
+ if(P.dcd>0||holder===P||P.slide>0||P.block>0)return;
  if(c==='KeyR'){anim(P,'tackle',14);P.dcd=45;const dx=B.x-P.x,dy=B.y-P.y,d=Math.hypot(dx,dy)||1,face=(dx*P.fx+dy*P.fy)/d>.2;
   if(holder&&holder.t!==P.t&&d<30&&face){if(foulChance(P,holder,false,.14))return;if(Math.random()<[.9,.82,.7,.55,.42,.32,.22][lvl]*(holder.spin>0?.2:1)){ST.t[P.t].tk++;setHolder(P);say('TACKLE!');sfx('tackle')}else{say('MISSED!');P.rec=14}}
   else if(!holder&&B.z<20&&d<30&&face){B.lob=null;B.vx=P.fx*5;B.vy=P.fy*5;kick=6;say('POKED AWAY!')}
@@ -1596,7 +1812,7 @@ function defend(c){
  else{P.block=26;anim(P,'block',26);P.dcd=60;say('BLOCK!')}}
 const canKick=()=>!gkBall&&holder===P||(!holder&&dist(P,B)<28&&!(B.lob&&B.z>=14));
 const boxLocked=()=>inBox(B)&&(needClear||lastTouch!==P.t);
-function flick(){if(boxLocked()){say('CLEAR THE BOX!');buf=[];return}B.vx=P.fx*2.9;B.vy=P.fy*2.9;B.vz=5.4;B.z=1;kick=8;holder=null;P.dash=18;for(const o of TM[1-P.t])if(dist(P,o)<55)o.stun=45;say('RAINBOW FLICK!');anim(P,'flick',20);bait(P,'flick');sCd=45;buf=[]}
+function flick(){if(boxLocked()){say('CLEAR THE BOX!');buf=[];return}B.vx=P.fx*2.9;B.vy=P.fy*2.9;B.vz=5.4;B.z=1;kick=8;holder=null;P.dash=18;for(const o of TM[1-P.t])if(dist(P,o)<55)o.stun=45;say('RAINBOW FLICK!');anim(P,'flick',20);sCd=45;buf=[]}
 function switchNear(){if(career.active)return;let b=null,bd=1e9;for(const m of TM[P.t]){if(m===P)continue;const d=dist(m,B);if(d<bd){bd=d;b=m}}if(b)switchTo(b)}
 function skillKey(c){
  if(state!=='play')return;
@@ -1609,12 +1825,12 @@ function skillKey(c){
  if(k==='F'){if(holder===P){const a=aimDir(P);
   for(const o of TM[1-P.t]){const cx=o.x-B.x,cy=o.y-B.y,al=cx*a[0]+cy*a[1],pe=Math.abs(cx*a[1]-cy*a[0]),inLane=al>0&&pe<24&&al<170,near=dist(P,o)<65,pr=[.97,.92,.85,.6,.4,.28,.18][lvl]*(inLane?.35:1);
    if(near&&Math.random()<pr){o.stun=22;o.cx='FOOLED!';o.ct=40}else if(near){o.cx='READ IT';o.ct=40}}
-  say('FAKE SHOT!');anim(P,'fake',24);bait(P,'fake');sCd=45}return}
+  say('FAKE SHOT!');anim(P,'fake',24);sCd=45}return}
  if(k==='E'){if(holder===P)flick();return}
- if(k==='Q'){P.dash=22;say('BURST!');anim(P,'burst',22);bait(P,'burst');sCd=45;return}
+ if(k==='Q'){P.dash=22;say('BURST!');anim(P,'burst',22);sCd=45;return}
  buf=buf.filter(b=>b.t>0);buf.push({k,t:70});
  const s=buf.map(b=>b.k).join('');
- if(holder===P&&s.endsWith('ZX')){P.spin=28;say('SPIN!');anim(P,'spin',28);bait(P,'spin');sCd=45;buf=[]}
+ if(holder===P&&s.endsWith('ZX')){P.spin=28;say('SPIN!');anim(P,'spin',28);sCd=45;buf=[]}
  else if(holder===P&&s.endsWith('XZC')){flick()}
 }
 function slideStep(p){p.slide--;if(p.slide===0)p.rec=24;step(p,p.sx,p.sy,4.6);
@@ -1831,7 +2047,7 @@ function drive(c){const p=P;let{ix,iy}=c;
  const coming=B.lob&&B.lob.t===p.t&&B.lob.to===p?B.lob:null;
  if(coming&&(!ix&&!iy||p.armT>0)){ix=(coming.tx-p.x)/14;iy=(coming.ty-p.y)/14} // hands off, or going for the header: you run onto it
  if(!coming&&p.recv>0&&!holder&&!gkBall&&!B.lob&&!ix&&!iy&&Math.hypot(B.vx,B.vy)>1.5){ix=(B.x+B.vx*7-p.x)/14;iy=(B.y+B.vy*7-p.y)/14}
- step(p,ix||(p.dash>0?p.fx:0),iy||(p.dash>0?p.fy:0),2.7*(c.sh&&!c.inAir?.75:1)*mul(p))}
+ step(p,ix||(p.dash>0?p.fx:0),iy||(p.dash>0?p.fy:0),2.7*cPace(p)*(c.sh&&!c.inAir?.75:1)*mul(p))}
 const seatTick=()=>{sCd--;skT--;for(const b of buf)b.t--};
 function simStep(){
  if(state==='paused')return;
@@ -1848,7 +2064,7 @@ function simStep(){
  if(state!=='play')return;
  const two=isHost(),mine=readCmd(),theirs=two?remoteCmd():null;
  act(mine);if(two)ctl(1,()=>act(theirs));
- for(const p of PL){p.dash--;p.spin--;p.stun--;p.block--;p.rec--;p.dcd--;p.recv--;p.armT--;if(p.fall>0)p.fall--;if(p.bait>0)p.bait--;if(p.ct>0)p.ct--}
+ for(const p of PL){p.dash--;p.spin--;p.stun--;p.block--;p.rec--;p.dcd--;p.recv--;p.armT--;if(p.ct>0)p.ct--}
  seatTick();if(two)ctl(1,seatTick);dfCd--;if(full)tsStep();ST.f++;{const pt=gkBall?gkBall.t:holder?holder.t:lastTouch;if(ST.t[pt])ST.t[pt].pf++}
  const people=[P];drive(mine);if(two)ctl(1,()=>{people.push(P);drive(theirs)});
  for(const p of PL)if(!people.includes(p)){if(p.slide>0)slideStep(p);else ai(p)}
@@ -1977,7 +2193,7 @@ function remoteCmd(){const n=NET,i=n.input,stale=performance.now()-n.inputAt>700
 const ACTS=['Tab','ShiftLeft','ShiftRight','KeyR','KeyT','KeyV','KeyF','KeyQ','KeyE','KeyZ','KeyX','KeyC'];
 
 // ---- host: send the state of the match ----
-const PF=['x','y','vx','vy','fx','fy','ph','ch','stun','spin','dash','slide','block','rec','ct','cx','an','at','ad','armT','dcd','hum','fall','fk','fd'];
+const PF=['x','y','vx','vy','fx','fy','ph','ch','stun','spin','dash','slide','block','rec','ct','cx','an','at','ad','armT','dcd','hum'];
 const GF=['x','y','ph','dive','diveDir','dl','dvy','cd','fx','fy','r'];
 const r2=v=>typeof v==='number'?Math.round(v*100)/100:v;
 const liveState=()=>state==='paused'?pausedFrom:state;
@@ -2143,7 +2359,7 @@ const HOW_PC=[
  ['🏃','Move','<kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to run. Shots automatically target the goal.'],
  ['🎯','Shoot and pass','Hold <kbd>Space</kbd> or click to charge, then release when the fast-filling bar reaches the green zone near the end of the bar. Shots automatically target the goal. Tap Space toward a teammate to pass, or press <kbd>B</kbd> for a separate pass button.'],
  ['🚀','Lob and cross','<kbd>K</kbd> (with the ball) sends the ball through the air to a teammate. From out wide it crosses into the box. The ring shows where it will land. Press <kbd>Space</kbd> or click as it arrives to head or volley it.'],
- ['✨','With the ball','Your right hand rests on <kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>I</kbd>: <kbd>J</kbd> fake shot · <kbd>K</kbd> lob · <kbd>L</kbd> rainbow flick · <kbd>I</kbd> spin · <kbd>U</kbd> clear (a big kick upfield). <b>Ankle breaker:</b> use a skill right in front of a defender. If he commits to a tackle at the wrong moment he can fall over or do the splits. Defenders: don\u2019t tackle into a skill move. <b>Burst:</b> double-tap any of <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>.'],
+ ['✨','With the ball','Your right hand rests on <kbd>J</kbd><kbd>K</kbd><kbd>L</kbd><kbd>I</kbd>: <kbd>J</kbd> fake shot · <kbd>K</kbd> lob · <kbd>L</kbd> rainbow flick · <kbd>I</kbd> spin · <kbd>U</kbd> clear (a big kick upfield). <b>Burst:</b> double-tap any of <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>.'],
  ['🛡️','Without the ball','Same keys, new jobs: <kbd>J</kbd> tackle · <kbd>K</kbd> switch player · <kbd>L</kbd> slide · <kbd>I</kbd> block. <kbd>Shift</kbd> also switches player any time.'],
  ['🎯','Shot timing','Hold Shoot or Space, then release when the marker is inside the green zone near the end of the bar. Letting it fill all the way is late. The green zone is bigger close to goal, smaller outside the box, and tiny from distance. Green shots cannot be saved by the goalkeeper, but defenders can block them. Yellow is saveable and unreliable, orange is usually wide, and red always misses.'],
  ...HOW_COMMON,
@@ -2153,68 +2369,21 @@ const HOW_PHONE=[
  ['🎯','Shoot','Hold Shoot to charge and release when the fast-filling bar reaches the green zone near the end. Shots automatically target the goal. Green timing is easier close to goal and much harder from distance.'],
  ['🤝','Pass','Point the joystick at a teammate and tap Pass.'],
  ['🚀','Lob and cross','Tap Lob to send it through the air. Out wide the button says Cross and aims into the box. The ring shows where it will land. Tap Shoot as it arrives to head or volley it.'],
- ['✨','With the ball','Fake, Burst, Flick, Spin and Clear. Use a skill right in front of a defender: if he tackles at the wrong moment he can fall or do the splits. Defenders, don\u2019t tackle into a skill move. Clear is a long kick upfield to get out of danger.'],
+ ['✨','With the ball','Fake, Burst, Flick, Spin and Clear. Clear is a long kick upfield to get out of danger.'],
  ['🛡️','Without the ball','Tackle, Slide, Block and Switch. The buttons change on their own.'],
  ...HOW_COMMON];
 const howHtml=()=>'<div class="how">'+(phone?HOW_PHONE:HOW_PC).map(r=>`<div class="hc"><span class="hi">${r[0]}</span><div><b>${r[1]}</b><p>${r[2]}</p></div></div>`).join('')+'</div>';
 
 let view='';
-function menu(v){if(NET&&v==='main')v='lobby';view=v;const o=$('ov');o.style.display='flex';o.classList.remove('lite','solid');o.scrollTop=0;
- if(['main','modes','maps','form','styles','timer','team','how','device','multi','lobby','profile','careerSetup','careerHub','careerTransfer','careerTraining','careerMedia','careerTactics'].includes(v))o.classList.add('solid');
+function menu(v){if(v==='main'&&career.active){career.active=false;careerSave()}if(NET&&v==='main')v='lobby';view=v;const o=$('ov');o.style.display='flex';o.classList.remove('lite','solid');o.scrollTop=0;
+ if(['main','modes','maps','form','styles','timer','team','how','device','multi','lobby','profile','careerSetup','careerHub','careerTransfer','careerTraining','careerMedia','careerTactics','careerLegacy'].includes(v))o.classList.add('solid');
  if(v==='lobby'||v==='multi'){netMenu(v);return}
  if(v==='over'){o.innerHTML=overHtml();return}
  if(v==='inv'||v==='shop'){shopMsg='';skinView(v);return}
  const back=`menu('${state==='paused'?'pause':'main'}')`,L=LVN[lvl].n;
  if(v==='profile'){state='menu';ambStop();o.innerHTML=profileHtml();return}
  if(v==='tournament'){state='menu';ambStop();o.innerHTML=`<div class="sub narrow"><div class="sh"><button class="bk" onclick="menu('main')">‹ Back</button><h1>🏆 Tournament</h1></div><div class="card2"><div class="trophy">🏆</div><h2>ISO Cup · 8 teams</h2><p style="margin:0">See the complete bracket before kickoff. Win to advance; a loss eliminates you. The other fixtures are played out to crown the champion.</p><p style="margin:0">Match setup: ${MODES[modeI].n} · ${MAPS[mapI].n} · ${LVN[lvl].n}</p><button class="big" onclick="startTournament()">▶ View tournament bracket</button></div></div>`;return}
- if(v==='careerSetup'){
-   state='menu'; ambStop();
-   o.innerHTML = `<div class="sub wide"><div class="sh"><button class="bk" onclick="menu('main')">‹ Back</button><h1>Player Career Setup</h1></div>
-   <div class="card2">
-     <input id="c_name" value="Player" maxlength="14" style="width:auto;margin:5px;padding:10px;border-radius:5px">
-     <select id="c_pos" style="padding:10px;margin:5px;background:#222;color:#fff;border-radius:5px"><option value="F">Forward</option><option value="W">Winger</option><option value="M">Midfielder</option><option value="D">Defender</option></select>
-     <select id="c_team" style="padding:10px;margin:5px;background:#222;color:#fff;border-radius:5px">${CAREER_TEAMS.map((t,i)=>`<option value="${i}">${t}</option>`).join('')}</select>
-     <button class="big" onclick="startCareer()">Start Career</button>
-   </div></div>`;
-   return;
- }
- if(v==='careerHub'){
-   state='menu'; ambStop();
-   let isEnd = career.week > career.maxWeeks;
-   let award = (isEnd && career.goals >= 20) ? '🏆 You won the Ballon d\'Or!' : (isEnd ? 'No awards this season.' : '');
-   o.innerHTML = `<div class="sub wide">
-     <div class="sh"><button class="bk" onclick="career.active=false;menu('main')">‹ Quit Career</button><h1>Career Hub - Season ${career.season}</h1></div>
-     <div class="card2 res" style="text-align:left; align-items:flex-start; width:100%">
-       <h2>${career.name} | ${CAREER_TEAMS[career.team]} | Pos: ${career.pos} | OVR: ${career.rating}</h2>
-       <div class="chips" style="margin-bottom:15px"><span>Week ${career.week}/${career.maxWeeks}</span><span>Wage: $${career.wages}</span><span>Goals: ${career.goals}</span></div>
-       ${isEnd ? `<p class="tk">${award}</p><button class="big" onclick="career.season++; career.week=1; career.goals=0; menu('careerHub')">Start Next Season</button>` : `<button class="big" onclick="playCareerMatch()">▶ Play Match (5v5)</button>`}
-       <div class="b" style="margin-top:15px; flex-wrap:wrap">
-         <button class="mini" onclick="menu('careerTransfer')">Transfer Market</button>
-         <button class="mini" onclick="menu('careerTraining')">Upgrade Rating</button>
-         <button class="mini" onclick="menu('careerMedia')">Media Interview</button>
-         <button class="mini" onclick="menu('careerTactics')">Tactics</button>
-       </div>
-       <div class="stc" style="margin-top:15px; width:100%; text-align:left"><b>Coach Advice:</b> <small>${career.goals >= (career.week/2) ? "Keep up the great form out there!" : "We need more goals from you, push harder."}</small></div>
-     </div>
-   </div>`;
-   return;
- }
- if(v==='careerTransfer'){
-   o.innerHTML = `<div class="sub narrow"><div class="sh"><button class="bk" onclick="menu('careerHub')">‹ Back</button><h1>Transfers</h1></div><div class="card2"><p>Request transfer to a new club.</p>${CAREER_TEAMS.map((t,i)=>`<button onclick="career.team=${i};career.wages+=200;menu('careerHub')">Join ${t}</button>`).join('')}</div></div>`;
-   return;
- }
- if(v==='careerTraining'){
-   o.innerHTML = `<div class="sub narrow"><div class="sh"><button class="bk" onclick="menu('careerHub')">‹ Back</button><h1>Upgrades</h1></div><div class="card2"><p>Spend wages to improve rating.</p><button class="big" onclick="if(career.wages>=500){career.wages-=500;career.rating++;menu('careerHub')}">Upgrade +1 OVR ($500)</button></div></div>`;
-   return;
- }
- if(v==='careerMedia'){
-   o.innerHTML = `<div class="sub narrow"><div class="sh"><button class="bk" onclick="menu('careerHub')">‹ Back</button><h1>Interview</h1></div><div class="card2"><p>"How do you feel about the season so far?"</p><button class="big" onclick="career.wages+=100;menu('careerHub')">Great (Fans +)</button><button class="big" onclick="menu('careerHub')">Focused (Coach +)</button></div></div>`;
-   return;
- }
- if(v==='careerTactics'){
-   o.innerHTML = `<div class="sub narrow"><div class="sh"><button class="bk" onclick="menu('careerHub')">‹ Back</button><h1>Tactics</h1></div><div class="card2"><p>Choose team focus.</p><button class="big" onclick="formSel[5]=1;menu('careerHub')">Attacking (1-2-2)</button><button class="big" onclick="formSel[5]=4;menu('careerHub')">Defensive (3-1-1)</button></div></div>`;
-   return;
- }
+ if(careerMenu(v,o))return;
  if(v==='tourneyBracket'){state='menu';ambStop();o.innerHTML=`<div class="sub wide"><div class="sh"><button class="bk" onclick="menu('main')">‹ Back</button><h1>🏆 ISO Cup Bracket</h1></div><div class="card2"><p class="st">Sixteen teams · Four knockout rounds · One champion</p>${bracketHtml()}<button class="big" onclick="startTournamentRound()">▶ Start quarterfinal</button><button class="mini" onclick="leaveTournament()">Cancel tournament</button></div></div>`;return}
  if(v==='tourneyNext'){const r=tournament.round+1,prev=tournament.results[tournament.round];o.innerHTML=`<div class="sub wide"><div class="sh"><h1>🏆 Updated Tournament Bracket</h1></div><div class="card2 res"><small class="sect">${TOURNEY_ROUNDS[tournament.round]} COMPLETE</small><h1 class="win">You advanced!</h1><div class="score"><span>You</span><b>${prev.score[0]}</b><i>–</i><b>${prev.score[1]}</b><span>${prev.opponent}</span></div>${bracketHtml()}<p>Next: <b>${TOURNEY_ROUNDS[r]}</b> against <b>${TOURNEY_OPPONENTS[r]}</b>. Difficulty: ${LVN[Math.min(6,tournament.baseLvl+r)].n}.</p><button class="big" onclick="tournament.round++;startTournamentRound()">▶ Play ${TOURNEY_ROUNDS[r]}</button><button class="mini danger" onclick="leaveTournament()">Quit tournament</button></div></div>`;return}
  if(v==='device'){state='menu';ambStop();const mob=/iPhone|iPod|Android.*Mobile/.test(navigator.userAgent);
@@ -2249,7 +2418,7 @@ function fig(p,col,me,gk){const sk=p.sk;if(sk)col=sk.rainbow?'hsl('+(frame*6%360
  if(gk&&p.dive>0&&!p.big){gp=gkPose(p);const e=gp.e;
   hop=gp.lift-13*e*gp.amp;lean=0;s=9-4*e;foot=e>0?[-3-4*e*gp.amp,-2*e]:null;
   arm=[[-17+13*e,-26-37*e],[17-12*e,-26-36*e]];y0+=gp.off}
- const q=p.pose||fallPose(p);if(q){if(q.s!==undefined)s=q.s;lean=q.lean||0;hop=q.hop||0;foot=q.foot||null;arm=q.arm||null}
+ const q=p.pose;if(q){if(q.s!==undefined)s=q.s;lean=q.lean||0;hop=q.hop||0;foot=q.foot||null;arm=q.arm||null}
  const y=y0-hop;
  ctx.save();
  if(q&&q.ox)ctx.translate(q.ox,0);if(an==='spin'){const c=Math.cos(u*Math.PI*4);ctx.translate(x,0);ctx.scale(Math.abs(c)<.18?.18*Math.sign(c||1):c,1);ctx.translate(-x,0)}
@@ -2572,9 +2741,8 @@ function place3(o,p,gk,cn){const sk=o.sk,sp=Math.hypot(p.vx||0,p.vy||0),isC=cn&&
  if(gk&&p.dive>0){const q=gkPose(p);dive=(p.diveDir||1)*1.35*q.e*q.amp;gz+=q.off;lift=q.lift;sp2=[2.5*q.e,-2.5*q.e];as=[0,0];el=[0,0];hop=0;lean=0;twist=0}
  if(p.stun>0)lean=-.15;
  if(isC){hop+=z0.hop||0;gx+=z0.ox||0;sq=z0.sq||1;tg=-(z0.lean||0)*.03+(z0.rot?-z0.rot:0);lean=0;twist=0;kn=[.12,.12];if(z0.arm){as=[0,0];el=[0,0];sp2=z0.arm.map((a,i)=>(i?-1:1)*Math.atan2(Math.abs(a[0]),a[1]+31))}if(z0.s!==undefined)ls=-(rs=Math.sin(ph)*z0.s*.04)}
- let spl=0;if(p.fall>0){const t=80-p.fall,k=t<12?ez(t/12):t<60?1:1-ez((t-60)/20),sd=p.fd||1,fl=Math.sin(t*.7)*(1-k)*.8;hop=0;lean=0;twist=0;as=[.8*k,-.8*k];sp2=[1.6*k,-1.6*k];el=[0,0];kn=[0,0];ls=rs=fl;if(p.fk==='split'){spl=k;lift=-13*k}else if(sd>0)dive=1.5*k;else tg=1.5*k}
  o.g.position.set(gx,Math.max(0,hop)+lift,gz);o.g.rotation.set(dive,yaw,tg);o.up.rotation.set(0,twist,-lean);o.g.scale.y=(sk.ch?1.15:1)*sq;
- for(let i=0;i<2;i++){o.leg[i].rotation.x=(i?-1:1)*1.3*spl;o.leg[i].rotation.z=i?rs:ls;o.knee[i].rotation.z=-kn[i];o.arm[i].rotation.z=as[i];o.arm[i].rotation.x=sp2[i];o.elb[i].rotation.z=el[i]}
+ for(let i=0;i<2;i++){o.leg[i].rotation.z=i?rs:ls;o.knee[i].rotation.z=-kn[i];o.arm[i].rotation.z=as[i];o.arm[i].rotation.x=sp2[i];o.elb[i].rotation.z=el[i]}
  o.spinR.visible=fxs==='spin';if(fxs==='spin'){o.spinR.rotation.z=frame*.5;o.spinR.position.y=8+(frame*2)%32}
  o.shield.visible=fxs==='block';if(fxs==='block')o.shield.material.opacity=.25+.2*Math.sin(frame*.5);
  for(const q of o.streaks){q.visible=fxs==='burst';q.scale.x=.6+A*.6+Math.random()*.4}
